@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Patrick &amp; Sara Take DC · Aug 13–15, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#faf6ee; --ink:#2b2620; --soft:#6b6257; --line:#e6ddcd;
+    --terra:#c15f3c; --terra-dk:#a34c2d; --green:#3e7a4e; --green-bg:#e7f0e8;
+    --amber-bg:#f5ead6; --card:#fffdf8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--cream);color:var(--ink);font:16px/1.6 "Inter",system-ui,sans-serif}
+  a{color:var(--terra-dk)}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif}
+  img{max-width:100%;display:block}
+
+  /* hero */
+  .hero{position:relative;min-height:66vh;display:flex;align-items:flex-end;color:#fff;
+    background:url("img/hero-capitol.jpg") center 35%/cover no-repeat #333}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,10,.15) 30%,rgba(20,15,10,.78))}
+  .hero-inner{position:relative;z-index:1;width:100%;max-width:980px;margin:0 auto;padding:96px 24px 44px}
+  .kicker{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:600;opacity:.92}
+  .hero h1{font-size:clamp(40px,7vw,72px);font-weight:700;line-height:1.05;margin:10px 0 14px}
+  .hero p{font-size:clamp(16px,2.4vw,20px);max-width:34em;opacity:.95}
+
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+  /* day nav */
+  .daynav{display:flex;gap:10px;flex-wrap:wrap;padding:22px 0 6px}
+  .daynav a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:999px;
+    background:var(--card);text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}
+  .daynav a:hover{border-color:var(--terra);color:var(--terra-dk)}
+
+  /* headliner */
+  .headliner{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:26px 0 8px;border-radius:18px;
+    overflow:hidden;background:#241f1a;color:#f5efe6}
+  .headliner img{width:100%;height:100%;object-fit:cover;min-height:240px}
+  .headliner .txt{padding:34px 30px;display:flex;flex-direction:column;justify-content:center}
+  .headliner .kicker{color:#e8a87f}
+  .headliner h2{font-size:clamp(26px,4vw,36px);margin:8px 0 10px;color:#fff}
+  .headliner p{opacity:.9;font-size:15px}
+  .headliner a.btn{margin-top:16px;align-self:flex-start;background:var(--terra);color:#fff;text-decoration:none;
+    padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px}
+  @media(max-width:700px){.headliner{grid-template-columns:1fr}}
+
+  /* legend */
+  .legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:22px 0 4px;padding:14px 18px;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;font-size:14px;color:var(--soft)}
+
+  /* badges */
+  .badge{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 10px;border-radius:999px;white-space:nowrap}
+  .b-gf{background:var(--green-bg);color:var(--green)}
+  .b-friendly{background:var(--amber-bg);color:#8a6320}
+  .b-time{background:#eee7d9;color:var(--soft);font-variant-numeric:tabular-nums}
+
+  /* day sections */
+  section.day{padding:30px 0 8px}
+  .dayhead{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:22px}
+  .dayhead h2{font-size:clamp(26px,4.4vw,38px)}
+  .dayhead span{color:var(--soft);font-size:14px;font-weight:500}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card img{height:185px;width:100%;object-fit:cover}
+  .card .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:20px;line-height:1.25}
+  .card h3 a{color:var(--ink);text-decoration:none;border-bottom:2px solid #e3b7a0}
+  .card h3 a:hover{color:var(--terra-dk)}
+  .card .addr{font-size:13px;color:var(--soft)}
+  .card p{font-size:14.5px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .note{margin:20px 0 6px;padding:14px 18px;border-left:4px solid var(--terra);background:var(--card);
+    border-radius:0 12px 12px 0;font-size:14.5px;color:var(--soft)}
+
+  footer{margin-top:56px;padding:30px 24px 44px;border-top:1px solid var(--line);text-align:center;
+    font-size:13px;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Thursday August 13 – Saturday August 15, 2026</div>
+    <h1>Patrick &amp; Sara<br>Take DC</h1>
+    <p>Two nights on Capitol Hill. Museums, a comedy show, and a gluten-free bakery trail running the whole way from Virginia Beach to the District and back.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <nav class="daynav">
+    <a href="#thu">Thu · The Drive Up</a>
+    <a href="#fri">Fri · Museums + The Show</a>
+    <a href="#sat">Sat · Pastry Trail Home</a>
+  </nav>
+
+  <div class="headliner">
+    <img src="img/atlas.jpg" alt="Atlas Performing Arts Center on H Street NE">
+    <div class="txt">
+      <div class="kicker">The Reason We're Going</div>
+      <h2>God Awful Movies — LIVE</h2>
+      <p>Friday 7:00 PM · Atlas Performing Arts Center, Lang Theatre · 1333 H St NE.<br>
+      VIP tickets, Row D, seats 106 &amp; 107. Doors early, we'll be seated by 6:30.</p>
+      <a class="btn" href="https://www.atlasarts.org/">Atlas Performing Arts Center →</a>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span class="badge b-gf">100% GLUTEN FREE</span> dedicated kitchen, everything is safe
+    <span class="badge b-friendly">GF FRIENDLY</span> real protocol, order with the usual heads-up
+  </div>
+
+  <!-- THURSDAY -->
+  <section class="day" id="thu">
+    <div class="dayhead"><h2>Thursday</h2><span>Virginia Beach → Washington · leave ~9:15 AM</span></div>
+    <div class="cards">
+      <div class="card">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~11:15 AM · LUNCH</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://www.pinkysrva.com/">Pinky's</a></h3>
+          <div class="addr">3015 Norfolk St, Richmond (Scott's Addition)</div>
+          <p>The whole menu is gluten free with a dedicated fryer. Smash burgers, wings, and fries you can actually order without a conversation.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/eclair.jpg" alt="Pastries">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~1:30 PM · TREAT STOP</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://www.kickshawsfxbg.com/">Kickshaws Bakery</a></h3>
+          <div class="addr">3631 Plank Rd, Fredericksburg (new location)</div>
+          <p>Dedicated gluten-free and top-allergen-free bakery five minutes off I-95. Cinnamon rolls, scones, breads, espresso for the last leg.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/loc.jpg" alt="Library of Congress reading room">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~3:30 PM · CHECK IN</span></div>
+          <h3><a href="https://www.capitolhillhotel-dc.com/">Capitol Hill Hotel</a></h3>
+          <div class="addr">200 C St SE, directly behind the Library of Congress</div>
+          <p>Small independent boutique on a quiet Hill block. Drop the car on valet, it stays there until Saturday.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/eastern-market.jpg" alt="Eastern Market facade">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">LATE AFTERNOON</span></div>
+          <h3><a href="https://easternmarket-dc.org/">Eastern Market Stroll</a></h3>
+          <div class="addr">7th St SE, a few blocks from the hotel</div>
+          <p>DC's 1873 public market and the prettiest blocks of the Hill. Walk it, snoop the row houses, work up an appetite.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">7:30 PM · DINNER</span><span class="badge b-friendly">GF FRIENDLY</span></div>
+          <h3><a href="https://www.easternpointcollective.com/the-duck-and-the-peach/">The Duck &amp; The Peach</a></h3>
+          <div class="addr">300 7th St SE, across from Eastern Market</div>
+          <p>James Beard-nominated seasonal cooking with a dedicated gluten-free fryer and a separate allergen menu. Celiac reviewers rave about how the staff handles it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRIDAY -->
+  <section class="day" id="fri">
+    <div class="dayhead"><h2>Friday</h2><span>Three museums, two photography shows, one live podcast</span></div>
+    <div class="cards">
+      <div class="card">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">7:30 AM · BREAKFAST</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://www.sweetcrimes.com/">Sweet Crimes Bakery</a></h3>
+          <div class="addr">1238 Pennsylvania Ave SE, two blocks from Eastern Market</div>
+          <p>Dedicated gluten-free bakery famous for its "donut cake," crusty breads, and breakfast sandwiches. Walkable from the hotel.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/natgeo.jpg" alt="National Geographic headquarters">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">9:00 AM · TICKETED</span></div>
+          <h3><a href="https://moe.nationalgeographic.org/en">Nat Geo Museum of Exploration</a></h3>
+          <div class="addr">1600 M St NW</div>
+          <p>Brand new, opened June 2026. Timed-entry tickets booked for 9:00, right when it opens, a full hour before the Smithsonians wake up.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~11:45 AM · LUNCH</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://www.chaiatacos.com/">Chaia Tacos</a></h3>
+          <div class="addr">615 I St NW, Chinatown</div>
+          <p>A 100% gluten-free and nut-free building. Seasonal vegetarian tacos on corn tortillas griddled to order. Born at DC's farmers markets.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/npg.jpg" alt="Gallery interior at the Reynolds Center">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~1:00 PM · FREE</span></div>
+          <h3><a href="https://npg.si.edu/">National Portrait Gallery</a></h3>
+          <div class="addr">8th &amp; G St NW, two blocks from lunch</div>
+          <p>The George Hurrell exhibition: golden-age Hollywood portrait photography. Plus the Outwin portrait competition and prints from Mathew Brady's negatives.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/nga.jpg" alt="National Gallery of Art">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~3:00 PM · FREE</span></div>
+          <h3><a href="https://www.nga.gov/">National Gallery of Art</a></h3>
+          <div class="addr">Constitution Ave NW, on the Mall</div>
+          <p>"Beneath the Surface: Mining and American Photography" closes August 23. We're catching it nine days before it disappears.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/injera.jpg" alt="Injera with stews">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">5:15 PM · DINNER</span><span class="badge b-friendly">GF FRIENDLY</span></div>
+          <h3><a href="https://www.ethiopicrestaurant.com/">Ethiopic</a></h3>
+          <div class="addr">401 H St NE, west end of the corridor</div>
+          <p>Ethiopian on H Street. They make 100% teff injera (naturally gluten free) with advance notice, and Patrick is calling it in that morning. Most of the stews are naturally GF.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/streetcar.jpg" alt="DC Streetcar on H Street">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">6:30 PM · SHOWTIME</span></div>
+          <h3><a href="https://www.atlasarts.org/">To the Atlas</a></h3>
+          <div class="addr">1333 H St NE · Lang Theatre · Row D</div>
+          <p>Short hop down H Street after dinner. The car stays at the hotel; the free DC Streetcar runs the whole corridor if we feel like riding it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SATURDAY -->
+  <section class="day" id="sat">
+    <div class="dayhead"><h2>Saturday</h2><span>The gluten-free pastry trail home · out by ~8:45 AM</span></div>
+    <div class="cards">
+      <div class="card">
+        <img src="img/eclair.jpg" alt="Chocolate eclairs">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~9:15 AM</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://thehappytart.com/">The Happy Tart</a></h3>
+          <div class="addr">410 S Maple Ave, Falls Church</div>
+          <p>Sara's pick: a dedicated gluten-free French patisserie. Tarts, eclairs, real GF croissants. A short detour west, then 495 drops us back onto 95 South.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/waffle.jpg" alt="Waffle with strawberries">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~11:15 AM · BRUNCH</span><span class="badge b-gf">100% GLUTEN FREE</span></div>
+          <h3><a href="https://521rva.com/">521 Biscuits &amp; Waffles</a></h3>
+          <div class="addr">521 E Main St, Richmond</div>
+          <p>An entirely gluten-free breakfast restaurant. Waffles, biscuits, breakfast sandwiches. Weekends only, which is exactly when we're driving past.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="chips"><span class="badge b-time">~3:00 PM</span></div>
+          <h3>Home</h3>
+          <div class="addr">Virginia Beach</div>
+          <p>Full of pastry, back by mid-afternoon.</p>
+        </div>
+      </div>
+    </div>
+    <div class="note">Backup bakeries if the day drifts: Rise Bakery in Adams Morgan (100% GF, famous croissants) before leaving DC, or Kickshaws in Fredericksburg again (open Saturdays 9–4).</div>
+  </section>
+
+</div>
+
+<footer>
+  Made for Sara · researched &amp; verified August 2026<br>
+  Photos via Wikimedia Commons and Wikipedia contributors (CC licenses)
+</footer>
+
+</body>
+</html>
